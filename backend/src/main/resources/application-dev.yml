@@ -1,0 +1,28 @@
+server:
+  port: 8082
+
+spring:
+  jpa:
+    hibernate:
+      ddl-auto: update
+  datasource:
+    url: jdbc:mysql://localhost:3306/api_management?useUnicode=true&characterEncoding=utf8&useSSL=false&serverTimezone=Asia/Shanghai
+    username: root
+    password: yourpassword
+
+  servlet:
+    multipart:
+      max-file-size: 800MB
+      max-request-size: 800MB
+app:
+  neo4j:
+    uri: bolt://localhost:7687
+    username: neo4j
+    password: password
+
+logging:
+  level:
+    root: info
+    org.hibernate.SQL: debug
+    com.example.apimgmt.service.SubsystemService: debug
+
